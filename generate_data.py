@@ -19,13 +19,23 @@ SEED = 42
 SECTORS = ["agritech", "healthtech", "fintech", "edtech", "cleantech", "logistics"]
 COUNTRIES = ["Rwanda", "Kenya", "Senegal", "DRC", "Ethiopia"]
 REGIONS = [
-    "East Africa", "West Africa", "Central Africa",
-    "Sub-Saharan Africa", "Horn of Africa", "Southern Africa",
+    "East Africa",
+    "West Africa",
+    "Central Africa",
+    "Sub-Saharan Africa",
+    "Horn of Africa",
+    "Southern Africa",
 ]
 BUDGET_TIERS = [5_000, 25_000, 50_000, 100_000, 250_000, 500_000, 1_000_000]
 DEADLINES = [
-    "2026-06-01", "2026-07-15", "2026-09-30", "2026-11-01",
-    "2027-01-31", "2027-03-15", "2027-06-30", "2027-12-31",
+    "2026-06-01",
+    "2026-07-15",
+    "2026-09-30",
+    "2026-11-01",
+    "2027-01-31",
+    "2027-03-15",
+    "2027-06-30",
+    "2027-12-31",
 ]
 
 ELIGIBILITY_EN = [
@@ -49,6 +59,7 @@ ELIGIBILITY_FR = [
 # ---------------------------------------------------------------------------
 # Template builders
 # ---------------------------------------------------------------------------
+
 
 def build_en_templates():
     """Return dict mapping sector -> English tender template string."""
@@ -392,21 +403,21 @@ def build_fr_templates():
 # ---------------------------------------------------------------------------
 
 TITLE_PREFIX_EN = {
-    "agritech":   "Call for Proposals: Digital Agriculture Innovation Grant",
+    "agritech": "Call for Proposals: Digital Agriculture Innovation Grant",
     "healthtech": "Request for Applications: Community Digital Health Initiative",
-    "fintech":    "Open Call: Financial Inclusion Technology Programme",
-    "edtech":     "Grant Opportunity: Education Technology Deployment Fund",
-    "cleantech":  "Tender Notice: Clean Energy Access and Climate Resilience",
-    "logistics":  "Procurement Notice: Trade Logistics Technology Modernisation",
+    "fintech": "Open Call: Financial Inclusion Technology Programme",
+    "edtech": "Grant Opportunity: Education Technology Deployment Fund",
+    "cleantech": "Tender Notice: Clean Energy Access and Climate Resilience",
+    "logistics": "Procurement Notice: Trade Logistics Technology Modernisation",
 }
 
 TITLE_PREFIX_FR = {
-    "agritech":   "Appel a propositions: Subvention Innovation Agriculture Numerique",
+    "agritech": "Appel a propositions: Subvention Innovation Agriculture Numerique",
     "healthtech": "Appel a candidatures: Initiative Sante Numerique Communautaire",
-    "fintech":    "Appel ouvert: Programme Technologie d'Inclusion Financiere",
-    "edtech":     "Opportunite de subvention: Fonds Deploiement Technologie Educative",
-    "cleantech":  "Avis d'appel d'offres: Acces Energie Propre et Resilience Climatique",
-    "logistics":  "Avis de marche: Modernisation Technologie Logistique Commerciale",
+    "fintech": "Appel ouvert: Programme Technologie d'Inclusion Financiere",
+    "edtech": "Opportunite de subvention: Fonds Deploiement Technologie Educative",
+    "cleantech": "Avis d'appel d'offres: Acces Energie Propre et Resilience Climatique",
+    "logistics": "Avis de marche: Modernisation Technologie Logistique Commerciale",
 }
 
 
@@ -443,16 +454,18 @@ def generate_tenders(rng, tenders_dir, en_templates, fr_templates):
         filepath = tenders_dir / f"{tender_id}.txt"
         filepath.write_text(text, encoding="utf-8")
 
-        metadata.append({
-            "tender_id": tender_id,
-            "language": lang,
-            "sector": sector,
-            "budget_usd": budget,
-            "deadline": deadline,
-            "region": region,
-            "eligibility": eligibility,
-            "title": title,
-        })
+        metadata.append(
+            {
+                "tender_id": tender_id,
+                "language": lang,
+                "sector": sector,
+                "budget_usd": budget,
+                "deadline": deadline,
+                "region": region,
+                "eligibility": eligibility,
+                "title": title,
+            }
+        )
 
     return metadata
 
@@ -493,20 +506,102 @@ def generate_profiles(data_dir):
     data_dir.mkdir(parents=True, exist_ok=True)
 
     profiles = [
-        {"id": "P01", "sector": "agritech",   "country": "Rwanda",   "employees": 12, "languages": ["en"],      "needs_text": NEEDS_TEXT["P01"], "past_funding": PAST_FUNDING["P01"]},
-        {"id": "P02", "sector": "healthtech", "country": "Kenya",    "employees": 30, "languages": ["en", "fr"], "needs_text": NEEDS_TEXT["P02"], "past_funding": PAST_FUNDING["P02"]},
-        {"id": "P03", "sector": "fintech",    "country": "Senegal",  "employees": 8,  "languages": ["fr"],       "needs_text": NEEDS_TEXT["P03"], "past_funding": PAST_FUNDING["P03"]},
-        {"id": "P04", "sector": "edtech",     "country": "DRC",      "employees": 15, "languages": ["fr"],       "needs_text": NEEDS_TEXT["P04"], "past_funding": PAST_FUNDING["P04"]},
-        {"id": "P05", "sector": "cleantech",  "country": "Ethiopia", "employees": 20, "languages": ["en"],       "needs_text": NEEDS_TEXT["P05"], "past_funding": PAST_FUNDING["P05"]},
-        {"id": "P06", "sector": "logistics",  "country": "Rwanda",   "employees": 25, "languages": ["en"],       "needs_text": NEEDS_TEXT["P06"], "past_funding": PAST_FUNDING["P06"]},
-        {"id": "P07", "sector": "agritech",   "country": "Kenya",    "employees": 10, "languages": ["en"],       "needs_text": NEEDS_TEXT["P07"], "past_funding": PAST_FUNDING["P07"]},
-        {"id": "P08", "sector": "healthtech", "country": "Senegal",  "employees": 18, "languages": ["fr"],       "needs_text": NEEDS_TEXT["P08"], "past_funding": PAST_FUNDING["P08"]},
-        {"id": "P09", "sector": "fintech",    "country": "Ethiopia", "employees": 6,  "languages": ["en"],       "needs_text": NEEDS_TEXT["P09"], "past_funding": PAST_FUNDING["P09"]},
-        {"id": "P10", "sector": "edtech",     "country": "Rwanda",   "employees": 22, "languages": ["en", "fr"], "needs_text": NEEDS_TEXT["P10"], "past_funding": PAST_FUNDING["P10"]},
+        {
+            "id": "P01",
+            "sector": "agritech",
+            "country": "Rwanda",
+            "employees": 12,
+            "languages": ["en"],
+            "needs_text": NEEDS_TEXT["P01"],
+            "past_funding": PAST_FUNDING["P01"],
+        },
+        {
+            "id": "P02",
+            "sector": "healthtech",
+            "country": "Kenya",
+            "employees": 30,
+            "languages": ["en", "fr"],
+            "needs_text": NEEDS_TEXT["P02"],
+            "past_funding": PAST_FUNDING["P02"],
+        },
+        {
+            "id": "P03",
+            "sector": "fintech",
+            "country": "Senegal",
+            "employees": 8,
+            "languages": ["fr"],
+            "needs_text": NEEDS_TEXT["P03"],
+            "past_funding": PAST_FUNDING["P03"],
+        },
+        {
+            "id": "P04",
+            "sector": "edtech",
+            "country": "DRC",
+            "employees": 15,
+            "languages": ["fr"],
+            "needs_text": NEEDS_TEXT["P04"],
+            "past_funding": PAST_FUNDING["P04"],
+        },
+        {
+            "id": "P05",
+            "sector": "cleantech",
+            "country": "Ethiopia",
+            "employees": 20,
+            "languages": ["en"],
+            "needs_text": NEEDS_TEXT["P05"],
+            "past_funding": PAST_FUNDING["P05"],
+        },
+        {
+            "id": "P06",
+            "sector": "logistics",
+            "country": "Rwanda",
+            "employees": 25,
+            "languages": ["en"],
+            "needs_text": NEEDS_TEXT["P06"],
+            "past_funding": PAST_FUNDING["P06"],
+        },
+        {
+            "id": "P07",
+            "sector": "agritech",
+            "country": "Kenya",
+            "employees": 10,
+            "languages": ["en"],
+            "needs_text": NEEDS_TEXT["P07"],
+            "past_funding": PAST_FUNDING["P07"],
+        },
+        {
+            "id": "P08",
+            "sector": "healthtech",
+            "country": "Senegal",
+            "employees": 18,
+            "languages": ["fr"],
+            "needs_text": NEEDS_TEXT["P08"],
+            "past_funding": PAST_FUNDING["P08"],
+        },
+        {
+            "id": "P09",
+            "sector": "fintech",
+            "country": "Ethiopia",
+            "employees": 6,
+            "languages": ["en"],
+            "needs_text": NEEDS_TEXT["P09"],
+            "past_funding": PAST_FUNDING["P09"],
+        },
+        {
+            "id": "P10",
+            "sector": "edtech",
+            "country": "Rwanda",
+            "employees": 22,
+            "languages": ["en", "fr"],
+            "needs_text": NEEDS_TEXT["P10"],
+            "past_funding": PAST_FUNDING["P10"],
+        },
     ]
 
     out_path = data_dir / "profiles.json"
-    out_path.write_text(json.dumps(profiles, indent=2, ensure_ascii=False), encoding="utf-8")
+    out_path.write_text(
+        json.dumps(profiles, indent=2, ensure_ascii=False), encoding="utf-8"
+    )
     return profiles
 
 
@@ -515,10 +610,10 @@ def generate_profiles(data_dir):
 # ---------------------------------------------------------------------------
 
 COUNTRY_TO_REGION = {
-    "Rwanda":   ["East Africa", "Sub-Saharan Africa"],
-    "Kenya":    ["East Africa", "Sub-Saharan Africa", "Horn of Africa"],
-    "Senegal":  ["West Africa", "Sub-Saharan Africa"],
-    "DRC":      ["Central Africa", "Sub-Saharan Africa"],
+    "Rwanda": ["East Africa", "Sub-Saharan Africa"],
+    "Kenya": ["East Africa", "Sub-Saharan Africa", "Horn of Africa"],
+    "Senegal": ["West Africa", "Sub-Saharan Africa"],
+    "DRC": ["Central Africa", "Sub-Saharan Africa"],
     "Ethiopia": ["Horn of Africa", "Sub-Saharan Africa", "East Africa"],
 }
 
@@ -577,12 +672,14 @@ def generate_gold_matches(profiles, tender_meta, data_dir):
 
         for rank, entry in enumerate(top3, start=1):
             score_val, _, tid, tender = entry
-            rows.append({
-                "profile_id": profile["id"],
-                "tender_id": tid,
-                "rank": rank,
-                "expert_score": score_val,
-            })
+            rows.append(
+                {
+                    "profile_id": profile["id"],
+                    "tender_id": tid,
+                    "rank": rank,
+                    "expert_score": score_val,
+                }
+            )
 
     df = pd.DataFrame(rows)
     assert len(df) == 30, f"Expected 30 gold rows, got {len(df)}"
@@ -595,6 +692,7 @@ def generate_gold_matches(profiles, tender_meta, data_dir):
 # ---------------------------------------------------------------------------
 # Main
 # ---------------------------------------------------------------------------
+
 
 def main():
     base = Path(__file__).parent
@@ -627,11 +725,15 @@ def main():
 
     assert en_count == 24, f"Expected 24 EN tenders, got {en_count}"
     assert fr_count == 16, f"Expected 16 FR tenders, got {fr_count}"
-    assert sectors_present == set(SECTORS), f"Missing sectors: {set(SECTORS) - sectors_present}"
+    assert sectors_present == set(SECTORS), (
+        f"Missing sectors: {set(SECTORS) - sectors_present}"
+    )
     assert len(profiles) == 10, f"Expected 10 profiles, got {len(profiles)}"
     assert len(gold_df) == 30, f"Expected 30 gold rows, got {len(gold_df)}"
 
-    print(f"EN={en_count}, FR={fr_count} | Sectors all present | 10 profiles | 30 gold rows")
+    print(
+        f"EN={en_count}, FR={fr_count} | Sectors all present | 10 profiles | 30 gold rows"
+    )
 
 
 if __name__ == "__main__":

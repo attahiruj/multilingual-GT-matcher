@@ -19,13 +19,67 @@ from rank_bm25 import BM25Okapi
 
 STOPWORDS = {
     # English
-    "a", "an", "the", "and", "or", "but", "in", "on", "at", "to", "for",
-    "of", "with", "by", "from", "is", "are", "was", "were", "be", "been",
-    "that", "this", "it", "its", "we", "our", "you", "your", "they", "their",
+    "a",
+    "an",
+    "the",
+    "and",
+    "or",
+    "but",
+    "in",
+    "on",
+    "at",
+    "to",
+    "for",
+    "of",
+    "with",
+    "by",
+    "from",
+    "is",
+    "are",
+    "was",
+    "were",
+    "be",
+    "been",
+    "that",
+    "this",
+    "it",
+    "its",
+    "we",
+    "our",
+    "you",
+    "your",
+    "they",
+    "their",
     # French
-    "le", "la", "les", "un", "une", "des", "et", "ou", "en", "au", "aux",
-    "de", "du", "par", "pour", "sur", "dans", "est", "sont", "que", "qui",
-    "ce", "se", "il", "ils", "elle", "elles", "nous", "vous",
+    "le",
+    "la",
+    "les",
+    "un",
+    "une",
+    "des",
+    "et",
+    "ou",
+    "en",
+    "au",
+    "aux",
+    "de",
+    "du",
+    "par",
+    "pour",
+    "sur",
+    "dans",
+    "est",
+    "sont",
+    "que",
+    "qui",
+    "ce",
+    "se",
+    "il",
+    "ils",
+    "elle",
+    "elles",
+    "nous",
+    "vous",
 }
 
 # ---------------------------------------------------------------------------
@@ -33,20 +87,20 @@ STOPWORDS = {
 # ---------------------------------------------------------------------------
 
 EN_PATTERNS = {
-    "title":       re.compile(r"TITLE:\s*(.+)", re.IGNORECASE),
-    "sector":      re.compile(r"SECTOR:\s*(.+)", re.IGNORECASE),
-    "budget":      re.compile(r"BUDGET:\s*USD\s*([\d,]+)", re.IGNORECASE),
-    "deadline":    re.compile(r"DEADLINE:\s*(.+)", re.IGNORECASE),
-    "region":      re.compile(r"REGION:\s*(.+)", re.IGNORECASE),
+    "title": re.compile(r"TITLE:\s*(.+)", re.IGNORECASE),
+    "sector": re.compile(r"SECTOR:\s*(.+)", re.IGNORECASE),
+    "budget": re.compile(r"BUDGET:\s*USD\s*([\d,]+)", re.IGNORECASE),
+    "deadline": re.compile(r"DEADLINE:\s*(.+)", re.IGNORECASE),
+    "region": re.compile(r"REGION:\s*(.+)", re.IGNORECASE),
     "eligibility": re.compile(r"ELIGIBILITY:\s*(.+)", re.IGNORECASE),
 }
 
 FR_PATTERNS = {
-    "title":       re.compile(r"TITRE:\s*(.+)", re.IGNORECASE),
-    "sector":      re.compile(r"SECTEUR:\s*(.+)", re.IGNORECASE),
-    "budget":      re.compile(r"BUDGET:\s*USD\s*([\d,]+)", re.IGNORECASE),
-    "deadline":    re.compile(r"DATE LIMITE:\s*(.+)", re.IGNORECASE),
-    "region":      re.compile(r"REGION:\s*(.+)", re.IGNORECASE),
+    "title": re.compile(r"TITRE:\s*(.+)", re.IGNORECASE),
+    "sector": re.compile(r"SECTEUR:\s*(.+)", re.IGNORECASE),
+    "budget": re.compile(r"BUDGET:\s*USD\s*([\d,]+)", re.IGNORECASE),
+    "deadline": re.compile(r"DATE LIMITE:\s*(.+)", re.IGNORECASE),
+    "region": re.compile(r"REGION:\s*(.+)", re.IGNORECASE),
     "eligibility": re.compile(r"ELIGIBILITE:\s*(.+)", re.IGNORECASE),
 }
 
@@ -54,10 +108,13 @@ FR_PATTERNS = {
 def detect_language(text: str) -> str:
     """Detect language; check FR headers first to avoid langdetect non-determinism."""
     header_zone = text[:200]
-    if re.search(r"TITRE:|DATE LIMITE:|ELIGIBILITE:|SECTEUR:", header_zone, re.IGNORECASE):
+    if re.search(
+        r"TITRE:|DATE LIMITE:|ELIGIBILITE:|SECTEUR:", header_zone, re.IGNORECASE
+    ):
         return "fr"
     try:
         from langdetect import detect
+
         return detect(text)
     except Exception:
         return "en"
@@ -80,15 +137,15 @@ def parse_tender(filepath: Path) -> dict:
         budget_usd = 0
 
     return {
-        "tender_id":   filepath.stem,
-        "language":    lang,
-        "title":       _extract("title"),
-        "sector":      _extract("sector").lower(),
-        "budget_usd":  budget_usd,
-        "deadline":    _extract("deadline"),
-        "region":      _extract("region"),
+        "tender_id": filepath.stem,
+        "language": lang,
+        "title": _extract("title"),
+        "sector": _extract("sector").lower(),
+        "budget_usd": budget_usd,
+        "deadline": _extract("deadline"),
+        "region": _extract("region"),
         "eligibility": _extract("eligibility"),
-        "full_text":   text,
+        "full_text": text,
     }
 
 
@@ -110,6 +167,7 @@ def load_tenders(tenders_dir: Path) -> list[dict]:
 # Indexing layer
 # ---------------------------------------------------------------------------
 
+
 def build_bm25_index(tenders: list[dict]) -> BM25Okapi:
     corpus = [normalize_text(t["full_text"]) for t in tenders]
     return BM25Okapi(corpus)
@@ -125,6 +183,7 @@ def build_embedding_index(tenders: list[dict], model) -> np.ndarray:
 # Scoring layer
 # ---------------------------------------------------------------------------
 
+
 def _minmax(v: np.ndarray) -> np.ndarray:
     lo, hi = v.min(), v.max()
     return (v - lo) / (hi - lo + 1e-9)
@@ -136,7 +195,9 @@ def score_semantic(query_text: str, tender_embeddings: np.ndarray, model) -> np.
     return (tender_embeddings @ q_emb) / norms
 
 
-def hybrid_score(bm25_scores: np.ndarray, sem_scores: np.ndarray, alpha: float = 0.5) -> np.ndarray:
+def hybrid_score(
+    bm25_scores: np.ndarray, sem_scores: np.ndarray, alpha: float = 0.5
+) -> np.ndarray:
     return (1 - alpha) * _minmax(bm25_scores) + alpha * _minmax(sem_scores)
 
 
@@ -210,7 +271,9 @@ def _summarize(profile: dict, tender: dict) -> str:
     return summary
 
 
-def save_summary(profile_id: str, tender_id: str, rank: int, summary: str, output_dir: Path) -> None:
+def save_summary(
+    profile_id: str, tender_id: str, rank: int, summary: str, output_dir: Path
+) -> None:
     fname = output_dir / f"profile_{profile_id}_tender_{tender_id}.md"
     content = f"# Match: {profile_id} × {tender_id}\n\n**Rank:** {rank}\n\n{summary}\n"
     fname.write_text(content, encoding="utf-8")
@@ -220,16 +283,21 @@ def save_summary(profile_id: str, tender_id: str, rank: int, summary: str, outpu
 # CLI
 # ---------------------------------------------------------------------------
 
+
 def main():
     parser = argparse.ArgumentParser(description="Multilingual Grant & Tender Matcher")
-    parser.add_argument("--profiles",       default="data/profiles.json", type=Path)
-    parser.add_argument("--tenders",        default="tenders/",           type=Path)
-    parser.add_argument("--output",         default="summaries/",         type=Path)
-    parser.add_argument("--topk",           default=5,                    type=int)
+    parser.add_argument("--profiles", default="data/profiles.json", type=Path)
+    parser.add_argument("--tenders", default="tenders/", type=Path)
+    parser.add_argument("--output", default="summaries/", type=Path)
+    parser.add_argument("--topk", default=5, type=int)
     parser.add_argument("--use-embeddings", action="store_true")
-    parser.add_argument("--alpha",          default=0.5,                  type=float)
-    parser.add_argument("--profile",        nargs="+", metavar="ID",
-                        help="Filter profiles, e.g. --profile 02 07  or  --profile P02 P07")
+    parser.add_argument("--alpha", default=0.5, type=float)
+    parser.add_argument(
+        "--profile",
+        nargs="+",
+        metavar="ID",
+        help="Filter profiles, e.g. --profile 02 07  or  --profile P02 P07",
+    )
     args = parser.parse_args()
 
     t0 = time.time()
@@ -248,41 +316,58 @@ def main():
     else:
         profiles = all_profiles
 
-    tenders  = load_tenders(args.tenders)
-    print(f"Loaded {len(tenders)} tenders, {len(profiles)} profiles  [{time.time()-t0:.1f}s]")
+    tenders = load_tenders(args.tenders)
+    print(
+        f"Loaded {len(tenders)} tenders, {len(profiles)} profiles  [{time.time() - t0:.1f}s]"
+    )
 
     bm25 = build_bm25_index(tenders)
-    print(f"BM25 index built  [{time.time()-t0:.1f}s]")
+    print(f"BM25 index built  [{time.time() - t0:.1f}s]")
 
     embedding_index = None
     model = None
     if args.use_embeddings:
         from sentence_transformers import SentenceTransformer
+
         model = SentenceTransformer("paraphrase-multilingual-MiniLM-L12-v2")
         embedding_index = build_embedding_index(tenders, model)
-        print(f"Embedding index built {embedding_index.shape}  [{time.time()-t0:.1f}s]")
+        print(
+            f"Embedding index built {embedding_index.shape}  [{time.time() - t0:.1f}s]"
+        )
 
     args.output.mkdir(parents=True, exist_ok=True)
 
     total_summaries = 0
     for profile in profiles:
         results = rank_profile(
-            profile, tenders, bm25, args.topk,
-            embedding_index=embedding_index, model=model,
+            profile,
+            tenders,
+            bm25,
+            args.topk,
+            embedding_index=embedding_index,
+            model=model,
         )
-        print(f"\n{'='*60}")
-        print(f"Profile {profile['id']} | {profile['sector']} | {profile['country']} | lang={profile['languages']}")
-        print(f"{'='*60}")
+        print(f"\n{'=' * 60}")
+        print(
+            f"Profile {profile['id']} | {profile['sector']} | {profile['country']} | lang={profile['languages']}"
+        )
+        print(f"{'=' * 60}")
         for match in results:
             summary = _summarize(profile, match)
-            save_summary(profile["id"], match["tender_id"], match["rank"], summary, args.output)
+            save_summary(
+                profile["id"], match["tender_id"], match["rank"], summary, args.output
+            )
             total_summaries += 1
-            print(f"  [{match['rank']}] {match['tender_id']}  score={match['score']:.3f}  {match['sector']}  {match['language'].upper()}  USD {match['budget_usd']:,}  {match['deadline']}")
+            print(
+                f"  [{match['rank']}] {match['tender_id']}  score={match['score']:.3f}  {match['sector']}  {match['language'].upper()}  USD {match['budget_usd']:,}  {match['deadline']}"
+            )
             # print(f"       {summary}")
             print(f"       {summary[:150]}...")
 
     elapsed = time.time() - t0
-    print(f"\nDone: {total_summaries} summaries saved to {args.output}/  [{elapsed:.1f}s]")
+    print(
+        f"\nDone: {total_summaries} summaries saved to {args.output}/  [{elapsed:.1f}s]"
+    )
 
 
 if __name__ == "__main__":

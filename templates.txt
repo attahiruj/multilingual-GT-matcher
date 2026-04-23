@@ -1,0 +1,316 @@
+# AI-Generated Templates for Multilingual GT Matcher
+
+## English Templates
+
+### Agritech Template
+TITLE: {title}
+
+SECTOR: {sector}
+
+BUDGET: USD {budget}
+
+DEADLINE: {deadline}
+
+REGION: {region}
+
+ELIGIBILITY: {eligibility}
+
+OVERVIEW
+
+The African Union Commission, through its Agricultural Development Fund, invites eligible organisations to submit proposals for the promotion of agricultural technology solutions across smallholder farming communities. This call targets scalable digital tools, precision farming systems, and supply-chain innovations that improve food security and farmer incomes in the designated region. Applicants must demonstrate field-tested prototypes and partnerships with local farmer cooperatives or extension services.
+
+SCOPE OF WORK
+
+Funded activities include pilot deployments of agritech platforms, capacity-building workshops for smallholder farmers, data collection on crop yields and market prices, and integration with national agricultural information systems. Cross-border collaboration between AU member states is strongly encouraged. Environmental sustainability assessments must be included in all project designs.
+
+REPORTING AND COMPLIANCE
+
+Grantees are required to submit quarterly progress reports, financial statements audited by a certified public accountant, and a final impact evaluation report within 30 days of project closure. All data collected under this grant must comply with the AU Data Policy Framework.
+___
+
+### Healthtech Template
+TITLE: {title}
+
+SECTOR: {sector}
+
+BUDGET: USD {budget}
+
+DEADLINE: {deadline}
+
+REGION: {region}
+
+ELIGIBILITY: {eligibility}
+
+OVERVIEW
+
+This tender is issued under the Africa Health Initiative to accelerate the deployment of digital health solutions in underserved communities. Priority is given to telemedicine platforms, electronic health record systems, disease surveillance tools, and mobile health interventions that strengthen primary healthcare delivery at the community level.
+
+SCOPE OF WORK
+
+Successful applicants will deploy health technology solutions at a minimum of five community health centres, train local health workers, integrate with national health information systems, and conduct outcome evaluations measuring patient reach, diagnostic accuracy, and cost per consultation. Data interoperability with WHO standards is mandatory.
+
+REPORTING AND COMPLIANCE
+
+All funded organisations must obtain ethical clearance from the relevant national health authority prior to implementation. Bi-annual reports, real-time dashboards shared with the contracting authority, and an independent mid-term review are required deliverables.
+___
+
+### Fintech Template
+TITLE: {title}
+
+SECTOR: {sector}
+
+BUDGET: USD {budget}
+
+DEADLINE: {deadline}
+
+REGION: {region}
+
+ELIGIBILITY: {eligibility}
+
+OVERVIEW
+
+The Pan-African Financial Inclusion Programme invites proposals for innovative financial technology solutions targeting unbanked and underbanked populations. Areas of interest include mobile money ecosystems, digital credit scoring, remittance cost reduction, and blockchain-based identity verification for financial access.
+
+SCOPE OF WORK
+
+Applicants must demonstrate regulatory compliance in at least one AU member state and a roadmap for multi-country expansion. Proposed solutions should be accessible on feature phones, require minimal data connectivity, and incorporate robust fraud prevention mechanisms. Partnerships with licensed financial institutions are required.
+
+REPORTING AND COMPLIANCE
+
+Funded entities must provide transaction volume reports monthly, undergo annual third-party security audits, and participate in the programme's shared learning network. Intellectual property developed under this grant must be licensed under open-source terms for non-commercial use within AU member states.
+___
+
+### Edtech Template
+TITLE: {title}
+
+SECTOR: {sector}
+
+BUDGET: USD {budget}
+
+DEADLINE: {deadline}
+
+REGION: {region}
+
+ELIGIBILITY: {eligibility}
+
+OVERVIEW
+
+The Continental Education Technology Fund supports organisations developing and deploying learning technology solutions that improve educational outcomes for out-of-school children, adult learners, and vocational training programmes across the continent. Multilingual content in indigenous and official AU languages is a requirement.
+
+SCOPE OF WORK
+
+Funded projects must cover curriculum design, technology platform development or adaptation, teacher training, and learning outcome assessment. Offline-first design is mandatory for low-connectivity environments. Projects must demonstrate gender parity in beneficiary reach and include learners with disabilities.
+
+REPORTING AND COMPLIANCE
+
+Grantees submit learning outcome data through the AU Education Management Information System, provide semi-annual narrative reports, and participate in a peer-review cohort with other funded organisations. An external evaluation at project close is mandatory.
+___
+
+### Cleantech Template
+TITLE: {title}
+
+SECTOR: {sector}
+
+BUDGET: USD {budget}
+
+DEADLINE: {deadline}
+
+REGION: {region}
+
+ELIGIBILITY: {eligibility}
+
+OVERVIEW
+
+Issued under the Africa Climate Action Facility, this grant supports clean technology enterprises delivering renewable energy access, energy efficiency solutions, waste management innovations, and climate adaptation technologies to rural and peri-urban communities. Alignment with the Paris Agreement and AU Agenda 2063 is required.
+
+SCOPE OF WORK
+
+Projects must install or expand clean energy infrastructure serving a minimum of 500 households or equivalent productive-use customers, provide technical maintenance training to community operators, document avoided carbon emissions, and establish revenue models ensuring operational sustainability beyond the grant period.
+
+REPORTING AND COMPLIANCE
+
+Carbon accounting must follow the Gold Standard methodology. Quarterly energy output reports, annual third-party audits, and a final climate impact assessment are required. All assets procured must meet international safety and environmental standards.
+___
+
+### Logistics Template
+TITLE: {title}
+
+SECTOR: {sector}
+
+BUDGET: USD {budget}
+
+DEADLINE: {deadline}
+
+REGION: {region}
+
+ELIGIBILITY: {eligibility}
+
+OVERVIEW
+
+The African Trade and Logistics Modernisation Fund issues this tender to support technology-driven improvements in cross-border trade, last-mile delivery, cold-chain management, and port or customs clearance automation. Priority is given to solutions that reduce trade costs for SMEs and informal traders in intra-African commerce.
+
+SCOPE OF WORK
+
+Funded organisations will deploy logistics platforms integrated with at least two national single-window trade systems, pilot last-mile delivery innovations in one or more underserved corridors, and provide capacity-building for SME exporters. Interoperability with the African Continental Free Trade Area digital infrastructure is expected.
+
+REPORTING AND COMPLIANCE
+
+Monthly shipment volume and cost-reduction metrics must be submitted to the contracting authority. Independent logistics audits are required bi-annually. All sub-contracted carriers must comply with AU road and air safety regulations.
+___
+
+## French Templates
+
+### Agritech Template
+TITRE: {title}
+
+SECTEUR: {sector}
+
+BUDGET: USD {budget}
+
+DATE LIMITE: {deadline}
+
+REGION: {region}
+
+ELIGIBILITE: {eligibility}
+
+APERCU
+
+La Commission de l'Union africaine, par l'intermediaire de son Fonds de developpement agricole, invite les organisations eligibles a soumettre des propositions pour la promotion de solutions technologiques agricoles au sein des communautes d'agriculteurs familiaux. Cet appel cible les outils numeriques evolutifs, les systemes d'agriculture de precision et les innovations de chaine d'approvisionnement qui ameliorent la securite alimentaire et les revenus des agriculteurs dans la region designe. Les candidats doivent presenter des prototypes testes sur le terrain.
+
+PORTEE DES TRAVAUX
+
+Les activites financees comprennent le deploiement pilote de plateformes agritech, des ateliers de renforcement des capacites pour les agriculteurs, la collecte de donnees sur les rendements et les prix du marche, et l'integration avec les systemes nationaux d'information agricole. La collaboration transfrontaliere entre les Etats membres de l'UA est fortement encouragee.
+
+RAPPORTS ET CONFORMITE
+
+Les beneficiaires sont tenus de soumettre des rapports d'avancement trimestriels, des etats financiers audites et un rapport final d'evaluation de l'impact dans les 30 jours suivant la cloture du projet. Toutes les donnees collectees doivent respecter le Cadre de politique des donnees de l'UA.
+___
+
+### Healthtech Template
+TITRE: {title}
+
+SECTEUR: {sector}
+
+BUDGET: USD {budget}
+
+DATE LIMITE: {deadline}
+
+REGION: {region}
+
+ELIGIBILITE: {eligibility}
+
+APERCU
+
+Cet appel d'offres est emis dans le cadre de l'Initiative africaine pour la sante afin d'accelerer le deploiement de solutions de sante numerique dans les communautes mal desservies. La priorite est donnee aux plateformes de telemedecine, aux systemes de dossiers de sante electroniques, aux outils de surveillance des maladies et aux interventions de sante mobile renforçant les soins de sante primaires.
+
+PORTEE DES TRAVAUX
+
+Les candidats retenus deploieront des solutions dans au minimum cinq centres de sante communautaires, formeront les agents de sante locaux, assureront l'integration avec les systemes nationaux d'information sanitaire et conduiront des evaluations mesurant la portee des patients et le cout par consultation. L'interoperabilite avec les normes OMS est obligatoire.
+
+RAPPORTS ET CONFORMITE
+
+Toutes les organisations financees doivent obtenir une autorisation ethique de l'autorite sanitaire nationale avant la mise en oeuvre. Des rapports biannuels, des tableaux de bord en temps reel et une revue a mi-parcours independante sont des livrables obligatoires.
+___
+
+### Fintech Template
+TITRE: {title}
+
+SECTEUR: {sector}
+
+BUDGET: USD {budget}
+
+DATE LIMITE: {deadline}
+
+REGION: {region}
+
+ELIGIBILITE: {eligibility}
+
+APERCU
+
+Le Programme panafricain d'inclusion financiere invite les candidats a proposer des solutions de technologie financiere innovantes ciblant les populations non bancarisees et sous-bancarisees. Les domaines d'interet comprennent les ecosystemes d'argent mobile, la notation de credit numerique, la reduction des couts de transfert de fonds et la verification d'identite pour l'acces financier.
+
+PORTEE DES TRAVAUX
+
+Les candidats doivent demontrer la conformite reglementaire dans au moins un Etat membre de l'UA et une feuille de route pour l'expansion multi-pays. Les solutions proposees doivent etre accessibles sur les telephones basiques, necessiter une connectivite minimale et incorporer des mecanismes robustes de prevention de la fraude.
+
+RAPPORTS ET CONFORMITE
+
+Les entites financees doivent fournir des rapports mensuels sur le volume des transactions, subir des audits de securite annuels par des tiers et participer au reseau d'apprentissage partage du programme. La propriete intellectuelle developpee doit etre concedee sous licence open source pour une utilisation non commerciale dans les Etats membres de l'UA.
+___
+
+### Edtech Template
+TITRE: {title}
+
+SECTEUR: {sector}
+
+BUDGET: USD {budget}
+
+DATE LIMITE: {deadline}
+
+REGION: {region}
+
+ELIGIBILITE: {eligibility}
+
+APERCU
+
+Le Fonds continental pour la technologie educative soutient les organisations qui developpent et deploient des solutions d'apprentissage ameliorant les resultats educatifs pour les enfants non scolarises, les apprenants adultes et les programmes de formation professionnelle. Le contenu multilingue en langues autochtones et officielles de l'UA est une exigence.
+
+PORTEE DES TRAVAUX
+
+Les projets finances doivent couvrir la conception des programmes d'etudes, le developpement de plateformes technologiques, la formation des enseignants et l'evaluation des resultats d'apprentissage. La conception hors ligne est obligatoire pour les environnements a faible connectivite. Les projets doivent demontrer la parite entre les sexes dans la portee des beneficiaires.
+
+RAPPORTS ET CONFORMITE
+
+Les beneficiaires soumettent les donnees de resultats d'apprentissage via le Systeme de gestion de l'information educative de l'UA, fournissent des rapports narratifs semi-annuels et participent a un groupe de pairs. Une evaluation externe en fin de projet est obligatoire.
+___
+
+### Cleantech Template
+TITRE: {title}
+
+SECTEUR: {sector}
+
+BUDGET: USD {budget}
+
+DATE LIMITE: {deadline}
+
+REGION: {region}
+
+ELIGIBILITE: {eligibility}
+
+APERCU
+
+Emis dans le cadre du Fonds africain d'action climatique, cette subvention soutient les entreprises de technologies propres qui fournissent un acces a l'energie renouvelable, des solutions d'efficacite energetique, des innovations dans la gestion des dechets et des technologies d'adaptation climatique aux communautes rurales et peri-urbaines. L'alignement sur l'Accord de Paris et l'Agenda 2063 de l'UA est requis.
+
+PORTEE DES TRAVAUX
+
+Les projets doivent installer ou etendre des infrastructures d'energie propre desservant au minimum 500 menages, fournir une formation technique aux operateurs communautaires, documenter les emissions de carbone evitees et etablir des modeles de revenus assurant la durabilite operationnelle.
+
+RAPPORTS ET CONFORMITE
+
+La comptabilite carbone doit suivre la methodologie Gold Standard. Des rapports trimestriels sur la production d'energie, des audits annuels par des tiers et une evaluation finale de l'impact climatique sont requis.
+___
+
+### Logistics Template
+TITRE: {title}
+
+SECTEUR: {sector}
+
+BUDGET: USD {budget}
+
+DATE LIMITE: {deadline}
+
+REGION: {region}
+
+ELIGIBILITE: {eligibility}
+
+APERCU
+
+Le Fonds de modernisation du commerce et de la logistique africains lance cet appel d'offres pour soutenir les ameliorations technologiques du commerce transfrontalier, de la livraison du dernier kilometre, de la gestion de la chaine du froid et de l'automatisation des douanes. La priorite est donnee aux solutions reduisant les couts commerciaux pour les PME dans le commerce intra-africain.
+
+PORTEE DES TRAVAUX
+
+Les organisations financees deploieront des plateformes logistiques integrees avec au moins deux systemes nationaux de guichet unique commercial, piloteront des innovations de livraison du dernier kilometre et fourniront un renforcement des capacites pour les exportateurs PME. L'interoperabilite avec l'infrastructure numerique de la ZLECAf est attendue.
+
+RAPPORTS ET CONFORMITE
+
+Les indicateurs mensuels de volume d'expedition et de reduction des couts doivent etre soumis a l'autorite contractante. Des audits logistiques independants sont requis biannuellement. Tous les transporteurs sous-traites doivent respecter les reglementations routieres et aeriennes de l'UA.

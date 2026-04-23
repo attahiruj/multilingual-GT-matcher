@@ -1,0 +1,23 @@
+TITRE: Appel a candidatures: Initiative Sante Numerique Communautaire 2026
+
+SECTEUR: healthtech
+
+BUDGET: USD 250,000
+
+DATE LIMITE: 2026-06-01
+
+REGION: Central Africa
+
+ELIGIBILITE: startups constituees dans un etat membre de l'UA
+
+APERCU
+
+Cet appel d'offres est emis dans le cadre de l'Initiative africaine pour la sante afin d'accelerer le deploiement de solutions de sante numerique dans les communautes mal desservies. La priorite est donnee aux plateformes de telemedecine, aux systemes de dossiers de sante electroniques, aux outils de surveillance des maladies et aux interventions de sante mobile renforçant les soins de sante primaires.
+
+PORTEE DES TRAVAUX
+
+Les candidats retenus deploieront des solutions dans au minimum cinq centres de sante communautaires, formeront les agents de sante locaux, assureront l'integration avec les systemes nationaux d'information sanitaire et conduiront des evaluations mesurant la portee des patients et le cout par consultation. L'interoperabilite avec les normes OMS est obligatoire.
+
+RAPPORTS ET CONFORMITE
+
+Toutes les organisations financees doivent obtenir une autorisation ethique de l'autorite sanitaire nationale avant la mise en oeuvre. Des rapports biannuels, des tableaux de bord en temps reel et une revue a mi-parcours independante sont des livrables obligatoires.

@@ -1,0 +1,23 @@
+TITLE: Request for Applications: Community Digital Health Initiative 2027
+
+SECTOR: healthtech
+
+BUDGET: USD 1,000,000
+
+DEADLINE: 2026-09-30
+
+REGION: East Africa
+
+ELIGIBILITY: startups incorporated in an AU member state
+
+OVERVIEW
+
+This tender is issued under the Africa Health Initiative to accelerate the deployment of digital health solutions in underserved communities. Priority is given to telemedicine platforms, electronic health record systems, disease surveillance tools, and mobile health interventions that strengthen primary healthcare delivery at the community level.
+
+SCOPE OF WORK
+
+Successful applicants will deploy health technology solutions at a minimum of five community health centres, train local health workers, integrate with national health information systems, and conduct outcome evaluations measuring patient reach, diagnostic accuracy, and cost per consultation. Data interoperability with WHO standards is mandatory.
+
+REPORTING AND COMPLIANCE
+
+All funded organisations must obtain ethical clearance from the relevant national health authority prior to implementation. Bi-annual reports, real-time dashboards shared with the contracting authority, and an independent mid-term review are required deliverables.

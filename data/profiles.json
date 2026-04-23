@@ -1,0 +1,114 @@
+[
+  {
+    "id": "P01",
+    "sector": "agritech",
+    "country": "Rwanda",
+    "employees": 12,
+    "languages": [
+      "en"
+    ],
+    "needs_text": "We develop smartphone apps to help smallholder farmers track crop yields and connect to markets.",
+    "past_funding": "USAID Feed the Future 2023"
+  },
+  {
+    "id": "P02",
+    "sector": "healthtech",
+    "country": "Kenya",
+    "employees": 30,
+    "languages": [
+      "en",
+      "fr"
+    ],
+    "needs_text": "We operate mobile clinics and telemedicine services for remote communities in East Africa.",
+    "past_funding": "Gates Foundation 2022"
+  },
+  {
+    "id": "P03",
+    "sector": "fintech",
+    "country": "Senegal",
+    "employees": 8,
+    "languages": [
+      "fr"
+    ],
+    "needs_text": "We provide mobile money and digital credit solutions to unbanked micro-entrepreneurs.",
+    "past_funding": "Mastercard Foundation 2023"
+  },
+  {
+    "id": "P04",
+    "sector": "edtech",
+    "country": "DRC",
+    "employees": 15,
+    "languages": [
+      "fr"
+    ],
+    "needs_text": "We create offline-first e-learning platforms for out-of-school children in francophone Africa.",
+    "past_funding": "UNESCO 2022"
+  },
+  {
+    "id": "P05",
+    "sector": "cleantech",
+    "country": "Ethiopia",
+    "employees": 20,
+    "languages": [
+      "en"
+    ],
+    "needs_text": "We install solar mini-grids and cookstove solutions for rural households.",
+    "past_funding": "GSMA Mobile for Development 2023"
+  },
+  {
+    "id": "P06",
+    "sector": "logistics",
+    "country": "Rwanda",
+    "employees": 25,
+    "languages": [
+      "en"
+    ],
+    "needs_text": "We run a last-mile logistics network connecting smallholder farmers to urban wholesale markets.",
+    "past_funding": "AfDB SheTrades 2022"
+  },
+  {
+    "id": "P07",
+    "sector": "agritech",
+    "country": "Kenya",
+    "employees": 10,
+    "languages": [
+      "en"
+    ],
+    "needs_text": "We build drone-based crop monitoring and precision irrigation systems for cooperatives.",
+    "past_funding": "AGRA 2023"
+  },
+  {
+    "id": "P08",
+    "sector": "healthtech",
+    "country": "Senegal",
+    "employees": 18,
+    "languages": [
+      "fr"
+    ],
+    "needs_text": "We deploy community health worker apps and disease surveillance dashboards.",
+    "past_funding": "CDC Group 2022"
+  },
+  {
+    "id": "P09",
+    "sector": "fintech",
+    "country": "Ethiopia",
+    "employees": 6,
+    "languages": [
+      "en"
+    ],
+    "needs_text": "We develop blockchain-based remittance rails reducing transfer costs for diaspora communities.",
+    "past_funding": "IFC Venture Lab 2023"
+  },
+  {
+    "id": "P10",
+    "sector": "edtech",
+    "country": "Rwanda",
+    "employees": 22,
+    "languages": [
+      "en",
+      "fr"
+    ],
+    "needs_text": "We create bilingual digital tutoring platforms for primary school learners in Rwanda.",
+    "past_funding": "UNICEF Innovation Fund 2022"
+  }
+]

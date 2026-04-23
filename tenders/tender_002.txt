@@ -1,0 +1,23 @@
+TITLE: Grant Opportunity: Education Technology Deployment Fund 2028
+
+SECTOR: edtech
+
+BUDGET: USD 1,000,000
+
+DEADLINE: 2027-03-15
+
+REGION: Horn of Africa
+
+ELIGIBILITY: youth-owned businesses aged 18-35
+
+OVERVIEW
+
+The Continental Education Technology Fund supports organisations developing and deploying learning technology solutions that improve educational outcomes for out-of-school children, adult learners, and vocational training programmes across the continent. Multilingual content in indigenous and official AU languages is a requirement.
+
+SCOPE OF WORK
+
+Funded projects must cover curriculum design, technology platform development or adaptation, teacher training, and learning outcome assessment. Offline-first design is mandatory for low-connectivity environments. Projects must demonstrate gender parity in beneficiary reach and include learners with disabilities.
+
+REPORTING AND COMPLIANCE
+
+Grantees submit learning outcome data through the AU Education Management Information System, provide semi-annual narrative reports, and participate in a peer-review cohort with other funded organisations. An external evaluation at project close is mandatory.

@@ -1,0 +1,23 @@
+TITRE: Appel ouvert: Programme Technologie d'Inclusion Financiere 2028
+
+SECTEUR: fintech
+
+BUDGET: USD 500,000
+
+DATE LIMITE: 2026-07-15
+
+REGION: Southern Africa
+
+ELIGIBILITE: entreprises dirigees par des femmes en zones rurales ou peri-urbaines
+
+APERCU
+
+Le Programme panafricain d'inclusion financiere invite les candidats a proposer des solutions de technologie financiere innovantes ciblant les populations non bancarisees et sous-bancarisees. Les domaines d'interet comprennent les ecosystemes d'argent mobile, la notation de credit numerique, la reduction des couts de transfert de fonds et la verification d'identite pour l'acces financier.
+
+PORTEE DES TRAVAUX
+
+Les candidats doivent demontrer la conformite reglementaire dans au moins un Etat membre de l'UA et une feuille de route pour l'expansion multi-pays. Les solutions proposees doivent etre accessibles sur les telephones basiques, necessiter une connectivite minimale et incorporer des mecanismes robustes de prevention de la fraude.
+
+RAPPORTS ET CONFORMITE
+
+Les entites financees doivent fournir des rapports mensuels sur le volume des transactions, subir des audits de securite annuels par des tiers et participer au reseau d'apprentissage partage du programme. La propriete intellectuelle developpee doit etre concedee sous licence open source pour une utilisation non commerciale dans les Etats membres de l'UA.

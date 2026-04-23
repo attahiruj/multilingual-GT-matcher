@@ -1,0 +1,23 @@
+TITLE: Open Call: Financial Inclusion Technology Programme 2026
+
+SECTOR: fintech
+
+BUDGET: USD 25,000
+
+DEADLINE: 2026-06-01
+
+REGION: Sub-Saharan Africa
+
+ELIGIBILITY: social enterprises with a measurable development mandate
+
+OVERVIEW
+
+The Pan-African Financial Inclusion Programme invites proposals for innovative financial technology solutions targeting unbanked and underbanked populations. Areas of interest include mobile money ecosystems, digital credit scoring, remittance cost reduction, and blockchain-based identity verification for financial access.
+
+SCOPE OF WORK
+
+Applicants must demonstrate regulatory compliance in at least one AU member state and a roadmap for multi-country expansion. Proposed solutions should be accessible on feature phones, require minimal data connectivity, and incorporate robust fraud prevention mechanisms. Partnerships with licensed financial institutions are required.
+
+REPORTING AND COMPLIANCE
+
+Funded entities must provide transaction volume reports monthly, undergo annual third-party security audits, and participate in the programme's shared learning network. Intellectual property developed under this grant must be licensed under open-source terms for non-commercial use within AU member states.

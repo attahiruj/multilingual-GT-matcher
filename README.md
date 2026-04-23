@@ -96,6 +96,11 @@ python matcher.py --profiles data/profiles.json --tenders tenders/ --topk 5
 
 # 3. (Optional) Run with hybrid embedding-based retrieval
 python matcher.py --profiles data/profiles.json --tenders tenders/ --use-embeddings
+
+# 4. (Optional) Run for a single profile (or a subset)
+python matcher.py --profile P02
+python matcher.py --profile 02
+python matcher.py --profile P02 P07 --use-embeddings
 ```
 
 ---

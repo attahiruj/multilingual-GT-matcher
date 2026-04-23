@@ -10,6 +10,7 @@ dependencies = [
     "numpy",
     "pandas",
     "rank-bm25>=0.2.2",
+    "sentence-transformers>=5.4.1",
 ]
 
 [dependency-groups]

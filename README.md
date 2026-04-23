@@ -103,10 +103,26 @@ python matcher.py --profiles data/profiles.json --tenders tenders/ --use-embeddi
 ## Pipeline Overview
 
 1. **Parse**: Extract text and metadata from EN/FR tender documents using dual-language regex patterns.
-2. **Index**: Build BM25 indices and (optionally) multilingual embedding vectors for semantic search.
-3. **Rank**: Score tenders against business needs and profiles using hybrid retrieval techniques.
-4. **Summarize**: Generate <80 word summaries in the user's preferred language (EN/FR).
-5. **Evaluate**: Benchmark performance against expert-curated gold matches using MRR@5 and Recall@5.
+2. **Index**: Build a BM25 index (default) or multilingual embedding vectors (optional, `--use-embeddings`).
+3. **Rank**: Score tenders against each business profile; hybrid mode linearly combines both scores.
+4. **Summarize**: Fill an EN or FR template with matched tender fields, capped at 80 words.
+5. **Evaluate**: Benchmark against expert-curated gold matches using MRR@5 and Recall@5.
+
+---
+
+## Retrieval Approaches
+
+### Default — BM25 (`rank-bm25`)
+
+No model, no internet required. Tenders and profile queries are tokenized and stop-word filtered (combined EN+FR list), then scored with BM25Okapi. Fast and fully offline.
+
+### Optional — Hybrid BM25 + Semantic (`--use-embeddings`)
+
+Adds dense retrieval using [`paraphrase-multilingual-MiniLM-L12-v2`](https://huggingface.co/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2). The model is downloaded automatically from Hugging Face on first run and cached at `~/.cache/huggingface/`. BM25 and cosine similarity scores are min-max normalized then combined:
+
+```text
+score = α × semantic + (1 − α) × BM25   (default α = 0.5)
+```
 
 ---
 
@@ -114,6 +130,5 @@ python matcher.py --profiles data/profiles.json --tenders tenders/ --use-embeddi
 
 - **[Evaluation Results](evaluate.ipynb)**: Benchmarking against `gold_matches.csv` using **MRR@5** and **Recall@5**.
 - **[Matcher CLI](matcher.py)**: Core tool for parsing, indexing, ranking, and summarizing tenders.
-  - Supports `--use-embeddings` for hybrid retrieval using `paraphrase-multilingual-MiniLM-L12-v2`.
 - **[Village Agent Design](village_agent.md)**: Product strategy for reaching illiterate cooperative leaders via WhatsApp Audio.
 - **[Process Log](process_log.md)**: Detailed development timeline and tool usage.
